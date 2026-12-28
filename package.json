@@ -33,21 +33,28 @@
     "production": [
       ">0.2%",
       "not dead",
-      "not op_mini all"
+      "not op_mini all",
+      "chrome 79"
     ],
     "development": [
       "last 1 chrome version",
       "last 1 firefox version",
-      "last 1 safari version"
+      "last 1 safari version",
+      "chrome 79"
     ]
   },
   "devDependencies": {
     "connected-react-router": "^6.7.0",
     "eslint-plugin-react-hooks": "^2.5.0",
-    "i18next": "^19.3.1",
-    "i18next-browser-languagedetector": "^4.0.2",
+    "i18next": "^26.3.4",
+    "i18next-browser-languagedetector": "^7.2.2",
     "i18next-xhr-backend": "^3.2.2",
     "react-redux": "^7.2.0",
     "react-router-dom": "^5.1.2"
+  },
+  "overrides": {
+    "i18next": {
+      "typescript": "^3.9.10"
+    }
   }
 }
